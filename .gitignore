@@ -1,0 +1,9 @@
+venv/
+.env
+bot.db
+bot.log
+__pycache__/
+*.pyc
+*.png
+*.mp4
+test.png
